@@ -1,0 +1,5 @@
+# Language stats: the main project is the Java REST service.
+# The PHP client and helper scripts are not counted, so GitHub shows Java first.
+clients/php/** linguist-vendored
+*.bat linguist-vendored
+*.cmd linguist-vendored
